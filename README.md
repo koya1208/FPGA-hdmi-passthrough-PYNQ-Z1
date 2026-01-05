@@ -16,9 +16,10 @@ PCからの入力映像、外部ディスプレイへの出力映像ともに192
 他のバージョンでは正しく動作しない可能性がある。
 
 ## 実行方法
-1. 空のフォルダ（例；project1）を予め準備し、そのフォルダ直下に本プロジェクトをダウンロードする
+1. 空のフォルダ（例：project1）を予め準備し、そのフォルダ直下に本プロジェクトをダウンロードする
 2. Vivadoプロジェクトを確認するには（`project1.xpr`）を開く
 3. vitis embedded developmentを開き、Workspaceにproject1vitisを指定する
 3. project1_plarformとproject1_componentともにBuildする
 4. PCからPYNQ-Z1のHDMI入力へ、PYNQ-Z1のHDMI出力を外部ディスプレイへ接続し、PYNQ-Z1の電源をONにする
 5. Vitis上で実行して、HDMIパススルー映像が表示されることを確認する
+
