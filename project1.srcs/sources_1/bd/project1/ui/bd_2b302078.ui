@@ -1,0 +1,87 @@
+{
+   "ActiveEmotionalView":"Default View",
+   "Default View_ScaleFactor":"0.670173",
+   "Default View_TopLeft":"385,-21",
+   "Display-PortTypeClock":"true",
+   "Display-PortTypeOthers":"true",
+   "Display-PortTypeReset":"true",
+   "ExpandedHierarchyInLayout":"",
+   "Grouping and No Loops_ScaleFactor":"0.469471",
+   "Grouping and No Loops_TopLeft":"-219,2",
+   "Interfaces View_Layers":"/proc_sys_reset_pixel_peripheral_reset:false|/proc_sys_reset_pixel_peripheral_aresetn:false|/S00_ARESETN_1:false|/dvi2rgb_0_PixelClk:false|/Net:false|/processing_system7_0_FCLK_CLK0:false|/processing_system7_0_FCLK_CLK2:false|/rst_ps7_0_100M_interconnect_aresetn:false|/rst_ps7_0_100M_peripheral_aresetn:false|/rst_ps7_0_142M_interconnect_aresetn:false|/processing_system7_0_FCLK_CLK1:false|/processing_system7_0_FCLK_RESET0_N:false|",
+   "Interfaces View_ScaleFactor":"0.740722",
+   "Interfaces View_TopLeft":"-100,-212",
+   "No Loops_ScaleFactor":"0.469471",
+   "No Loops_TopLeft":"-230,2",
+   "Reduced Jogs_Layers":"/proc_sys_reset_pixel_peripheral_reset:true|/proc_sys_reset_pixel_peripheral_aresetn:true|/S00_ARESETN_1:true|/dvi2rgb_0_PixelClk:true|/Net:true|/processing_system7_0_FCLK_CLK0:true|/processing_system7_0_FCLK_CLK2:true|/rst_ps7_0_100M_interconnect_aresetn:true|/rst_ps7_0_100M_peripheral_aresetn:true|/rst_ps7_0_142M_interconnect_aresetn:true|/processing_system7_0_FCLK_CLK1:true|/processing_system7_0_FCLK_RESET0_N:true|",
+   "Reduced Jogs_ScaleFactor":"0.451108",
+   "Reduced Jogs_TopLeft":"-175,2",
+   "guistr":"# # String gsaved with Nlview 7.8.0 2024-04-26 e1825d835c VDI=44 GEI=38 GUI=JA:21.0
+#  -string -flagsOSRD
+preplace port DDR -pg 1 -lvl 9 -x 2890 -y 440 -defaultsOSRD
+preplace port FIXED_IO -pg 1 -lvl 9 -x 2890 -y 460 -defaultsOSRD
+preplace port hdmi_in -pg 1 -lvl 0 -x 0 -y 80 -defaultsOSRD
+preplace port hdmi_out -pg 1 -lvl 9 -x 2890 -y 760 -defaultsOSRD
+preplace port hdmi_in_ddc -pg 1 -lvl 9 -x 2890 -y 90 -defaultsOSRD
+preplace portBus hdmi_in_hpd -pg 1 -lvl 9 -x 2890 -y 820 -defaultsOSRD
+preplace portBus hdmi_out_hpd -pg 1 -lvl 9 -x 2890 -y 920 -defaultsOSRD
+preplace inst processing_system7_0 -pg 1 -lvl 7 -x 2260 -y 510 -defaultsOSRD
+preplace inst dvi2rgb_0 -pg 1 -lvl 1 -x 130 -y 110 -defaultsOSRD
+preplace inst rgb2dvi_0 -pg 1 -lvl 7 -x 2260 -y 760 -swap {0 1 2 3 4 5 6 7 8 9 11 10} -defaultsOSRD
+preplace inst v_axi4s_vid_out_0 -pg 1 -lvl 6 -x 1820 -y 810 -swap {0 1 2 3 4 5 6 7 8 9 10 11 12 13 14 15 16 17 18 19 20 26 21 22 23 27 24 25 28 29 30 31 32 33 34} -defaultsOSRD
+preplace inst v_vid_in_axi4s_0 -pg 1 -lvl 2 -x 440 -y 240 -defaultsOSRD
+preplace inst axi_vdma_0 -pg 1 -lvl 5 -x 1440 -y 510 -defaultsOSRD
+preplace inst v_tc_in -pg 1 -lvl 5 -x 1440 -y 250 -defaultsOSRD
+preplace inst v_tc_out -pg 1 -lvl 5 -x 1440 -y 770 -swap {0 1 2 3 4 5 6 7 8 9 10 11 12 13 14 15 16 17 18 19 20 21 22 23 26 25 30 27 28 29 31 24 32 33 34} -defaultsOSRD
+preplace inst axi_interconnect_0 -pg 1 -lvl 2 -x 440 -y 530 -defaultsOSRD
+preplace inst rst_ps7_0_100M -pg 1 -lvl 8 -x 2690 -y 620 -swap {1 0 2 3 4 5 6 7 9 8} -defaultsOSRD
+preplace inst rst_ps7_0_142M -pg 1 -lvl 6 -x 1820 -y 270 -defaultsOSRD
+preplace inst proc_sys_reset_pixel -pg 1 -lvl 3 -x 810 -y 540 -defaultsOSRD
+preplace inst axi_interconnect_1 -pg 1 -lvl 6 -x 1820 -y 500 -defaultsOSRD
+preplace inst axi_dynclk_0 -pg 1 -lvl 3 -x 810 -y 740 -swap {0 1 2 3 4 5 6 7 8 9 10 11 12 13 14 15 16 17 18 19 20 23 21 22 25 24} -defaultsOSRD
+preplace inst xlconstant_0 -pg 1 -lvl 8 -x 2690 -y 820 -defaultsOSRD
+preplace inst xlconstant_1 -pg 1 -lvl 8 -x 2690 -y 920 -defaultsOSRD
+preplace inst util_ds_buf_0 -pg 1 -lvl 4 -x 1110 -y 760 -defaultsOSRD
+preplace netloc processing_system7_0_FCLK_CLK0 1 1 7 280 720 590 830 N 830 1240 960 NJ 960 2010 650 2510
+preplace netloc processing_system7_0_FCLK_CLK1 1 1 7 290 710 590 650 N 650 1260 920 1620 660 2000 640 2490
+preplace netloc processing_system7_0_FCLK_CLK2 1 0 8 20 10 NJ 10 NJ 10 N 10 N 10 NJ 10 NJ 10 2500
+preplace netloc dvi2rgb_0_PixelClk 1 1 4 250 100 640 200 N 200 N
+preplace netloc Net 1 4 3 1270 940 1650 950 2020J
+preplace netloc processing_system7_0_FCLK_RESET0_N 1 2 6 640 930 N 930 N 930 1630 670 N 670 2520
+preplace netloc rst_ps7_0_100M_peripheral_aresetn 1 0 9 20 490 240 750 610J 840 N 840 1250 970 NJ 970 2030J 840 2490J 750 2860
+preplace netloc rst_ps7_0_100M_interconnect_aresetn 1 1 8 270 80 NJ 80 N 80 1240 100 NJ 100 NJ 100 NJ 100 2870
+preplace netloc dvi2rgb_0_aPixelClkLckd 1 1 2 260 110 620J
+preplace netloc proc_sys_reset_pixel_peripheral_aresetn 1 3 2 990 320 N
+preplace netloc proc_sys_reset_pixel_peripheral_reset 1 1 3 290 90 NJ 90 980
+preplace netloc rst_ps7_0_142M_interconnect_aresetn 1 5 2 1650 170 1990
+preplace netloc S00_ARESETN_1 1 5 2 1650 650 1990
+preplace netloc xlconstant_0_dout 1 8 1 N 820
+preplace netloc xlconstant_1_dout 1 8 1 N 920
+preplace netloc axi_dynclk_0_PXL_CLK_O 1 3 1 NJ 760
+preplace netloc processing_system7_0_DDR 1 7 2 NJ 440 N
+preplace netloc processing_system7_0_FIXED_IO 1 7 2 NJ 460 N
+preplace netloc dvi2rgb_0_RGB 1 1 1 240 70n
+preplace netloc v_vid_in_axi4s_0_video_out 1 2 3 630 210 N 210 1260
+preplace netloc axi_vdma_0_M_AXIS_MM2S 1 5 1 1610 490n
+preplace netloc v_axi4s_vid_out_0_vid_io_out 1 6 1 N 740
+preplace netloc v_vid_in_axi4s_0_vtiming_out 1 2 3 590 180 N 180 N
+preplace netloc v_tc_1_vtiming_out 1 5 1 N 750
+preplace netloc TMDS_0_1 1 0 1 N 80
+preplace netloc rgb2dvi_0_TMDS 1 7 2 NJ 760 N
+preplace netloc processing_system7_0_M_AXI_GP0 1 1 7 280 60 NJ 60 N 60 N 60 NJ 60 NJ 60 2490
+preplace netloc axi_interconnect_0_M00_AXI 1 2 3 610 440 N 440 N
+preplace netloc axi_interconnect_0_M01_AXI 1 2 3 600 160 N 160 N
+preplace netloc axi_interconnect_0_M02_AXI 1 2 3 610 640 N 640 1230
+preplace netloc dvi2rgb_0_DDC 1 1 8 250J 70 NJ 70 N 70 1260 90 NJ 90 NJ 90 NJ 90 NJ
+preplace netloc axi_vdma_0_M_AXI_MM2S 1 5 1 1610 410n
+preplace netloc axi_vdma_0_M_AXI_S2MM 1 5 1 1640 430n
+preplace netloc axi_interconnect_1_M00_AXI 1 6 1 N 500
+preplace netloc axi_interconnect_0_M03_AXI 1 2 1 600 560n
+levelinfo -pg 1 0 130 440 810 1110 1440 1820 2260 2690 2890
+pagesize -pg 1 -db -bbox -sgen -100 0 3060 980
+"
+}
+{
+   "da_clkrst_cnt":"5",
+   "da_ps7_cnt":"1"
+}
